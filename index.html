@@ -1,0 +1,217 @@
+<!--
+Personal Website (single-file) - English
+
+How to use:
+1) Create a GitHub repo named: <your-username>.github.io
+2) Replace placeholders below (YOUR_NAME, YOUR_TITLE, EMAIL, ORCID, social links, publications, projects)
+3) Commit this file as `index.html` to the repository's default branch (usually `main`)
+4) Push to GitHub. Visit https://<your-username>.github.io to see the site.
+
+Optional extras:
+- Add a CNAME file to enable a custom domain.
+- Replace the Publications section with an automated BibTeX page or DOI links if you like.
+- If you want a blog, I can give you a Jekyll/Hugo/Next template and a GitHub Actions workflow.
+
+License: you may reuse and edit this template freely.
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>YOUR NAME — Researcher | Developer</title>
+  <meta name="description" content="Personal website of YOUR NAME — research, publications, projects, and interests." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#9fb0c8; --accent:#7ec8ff; --text:#e6eef8;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;background:linear-gradient(180deg,#071026 0%,var(--bg) 100%);color:var(--text);-webkit-font-smoothing:antialiased;line-height:1.55}
+    .site{max-width:var(--maxw);margin:0 auto;padding:28px}
+    header.header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .avatar{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#b9e6ff);display:flex;align-items:center;justify-content:center;color:#022; font-weight:700}
+    .brand h1{font-size:1.05rem;margin:0}
+    nav{display:flex;gap:12px;align-items:center}
+    a{color:var(--accent);text-decoration:none}
+    .btn{padding:8px 12px;border-radius:10px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.03)}
+
+    main{margin-top:32px}
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:start}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:20px;border:1px solid rgba(255,255,255,0.03)}
+    .intro h2{margin:0 0 8px;font-size:1.6rem}
+    .subtitle{color:var(--muted);margin:0 0 16px}
+    .cta{display:flex;gap:10px;margin-top:14px}
+    .muted{color:var(--muted)}
+
+    section{margin-top:24px}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    .project{padding:14px;border-radius:10px;background:rgba(0,0,0,0.15);border:1px solid rgba(255,255,255,0.02)}
+    .project h4{margin:0 0 6px}
+    ul.pub{padding-left:18px;margin:8px 0}
+
+    footer{margin-top:36px;padding:18px 0;text-align:center;color:var(--muted);font-size:0.9rem}
+
+    /* responsive */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr}
+      .avatar{width:48px;height:48px}
+      .brand h1{font-size:1rem}
+      .grid-2{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="site">
+    <header class="header">
+      <div class="brand">
+        <div class="avatar">YN</div>
+        <div>
+          <h1>YOUR NAME</h1>
+          <div class="muted">Researcher · Space Physics / Solar Radio Imaging</div>
+        </div>
+      </div>
+      <nav aria-label="Main navigation">
+        <a class="btn" href="#about">About</a>
+        <a class="btn" href="#research">Research</a>
+        <a class="btn" href="#publications">Publications</a>
+        <a class="btn" href="#projects">Projects</a>
+        <a class="btn" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="intro card">
+          <h2>Hi — I'm YOUR NAME.</h2>
+          <p class="subtitle">Space Physics • Solar Radio Imaging • Data Analysis & Simulation</p>
+          <p>I develop tools and analysis methods for solar radio imaging and study coronal dynamics such as CME-driven coronal dimming. I enjoy open-source science, reproducible code and making data products easy to use.</p>
+          <div class="cta">
+            <a href="#projects" class="btn">See projects</a>
+            <a href="mailto:your-email@example.com" class="btn">Email me</a>
+          </div>
+        </div>
+
+        <aside class="card">
+          <h3>Quick facts</h3>
+          <ul style="margin:8px 0;padding-left:18px">
+            <li><strong>Current:</strong> PhD candidate / Researcher (replace)</li>
+            <li><strong>Location:</strong> City, Country</li>
+            <li><strong>ORCID:</strong> <a href="#">0000-0000-0000-0000</a></li>
+            <li><strong>Contact:</strong> your-email@example.com</li>
+          </ul>
+          <hr style="border:none;border-top:1px solid rgba(255,255,255,0.03);margin:12px 0">
+          <div>
+            <strong>Follow</strong>
+            <div style="margin-top:8px;display:flex;gap:8px">
+              <a href="#">GitHub</a>
+              <a href="#">Google Scholar</a>
+              <a href="#">LinkedIn</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <section id="about" class="card">
+        <h3>About</h3>
+        <p>I work on observational and computational studies of the solar corona with a focus on radio imaging techniques (single-dish, interferometry, phased arrays), CME dynamics and coronal dimming. I write open-source analysis software and reproducible notebooks for the community.</p>
+        <p class="muted">Tip: Replace this text with a 3–5 sentence professional summary and a short personal sentence (hobbies, languages, etc.).</p>
+      </section>
+
+      <section id="research" class="grid-2">
+        <div class="card">
+          <h3>Research interests</h3>
+          <ul>
+            <li>Solar radio imaging & interferometry</li>
+            <li>Coronal mass ejections and coronal dimming</li>
+            <li>MHD simulations and data-driven modeling</li>
+            <li>Open-source software for astrophysical data analysis</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Skills & tools</h3>
+          <p class="muted">Languages & libraries:</p>
+          <ul>
+            <li>Python (numpy, scipy, astropy, sunpy)</li>
+            <li>git, GitHub, Jupyter</li>
+            <li>Data visualization (matplotlib, bokeh)</li>
+            <li>IDL / CASA / radio-specific tools (if applicable)</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="publications" class="card">
+        <h3>Selected publications</h3>
+        <p class="muted">(Use DOI links or arXiv links; this is a placeholder list — replace with your papers.)</p>
+        <ul class="pub">
+          <li><strong>Wang, S.</strong>, et al. 2025. Title of paper. <em>Journal Name</em>. DOI: <a href="#">10.XXXX/XXXXX</a></li>
+          <li><strong>Wang, S.</strong> 2024. Title of paper. <em>Conference / Journal</em>. arXiv: <a href="#">arXiv:XXXX.YYYY</a></li>
+        </ul>
+        <p><a href="#">Full publications list on Google Scholar / ORCID</a></p>
+      </section>
+
+      <section id="projects">
+        <h3>Projects & code</h3>
+        <div class="projects">
+          <article class="project card">
+            <h4><a href="#">Project One</a></h4>
+            <p class="muted">A short sentence describing the repository — what it does and why it's useful.</p>
+            <p><a href="#">GitHub</a> · <a href="#">Docs</a></p>
+          </article>
+
+          <article class="project card">
+            <h4><a href="#">Project Two</a></h4>
+            <p class="muted">Short description. Mention if it's reproducible and includes notebooks.</p>
+            <p><a href="#">GitHub</a> · <a href="#">Paper</a></p>
+          </article>
+
+          <article class="project card">
+            <h4><a href="#">Teaching / Demos</a></h4>
+            <p class="muted">Small notebooks and demos for methods and tutorials.</p>
+            <p><a href="#">Notebook</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="interests" class="card">
+        <h3>Other interests</h3>
+        <p>Photography, hiking, chess, and electronic music production. (Optional: link to a portfolio or a small blog where you talk about these.)</p>
+      </section>
+
+      <section id="contact" class="card">
+        <h3>Contact</h3>
+        <p>If you want to collaborate, reproduce a result, or ask about data/code, email me at <a href="mailto:your-email@example.com">your-email@example.com</a>.</p>
+        <p class="muted">You can also find my code on <a href="#">GitHub</a> and publications on <a href="#">Google Scholar</a>.</p>
+      </section>
+
+      <footer>
+        <small>© <span id="year">2026</span> YOUR NAME — Built with HTML & CSS • Hosted on GitHub Pages</small>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // small utilities
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const href = a.getAttribute('href');
+        if(href.length>1){
+          e.preventDefault();
+          const el = document.querySelector(href);
+          if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+        }
+      });
+    });
+  </script>
+</body>
+</html>
